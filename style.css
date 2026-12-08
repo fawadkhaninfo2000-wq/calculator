@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 390px;
+    min-height: 100vh;
+    background: #000;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.display {
+    min-height: 220px;
+    color: white;
+    font-size: clamp(55px, 15vw, 85px);
+    font-weight: 300;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    padding: 20px 5px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    padding-bottom: 20px;
+}
+
+button {
+    width: 100%;
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 50%;
+    background: #333333;
+    color: white;
+    font-size: 29px;
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.15s, transform 0.1s;
+}
+
+button:active {
+    background: #777;
+    transform: scale(0.94);
+}
+
+.gray {
+    background: #a5a5a5;
+    color: black;
+}
+
+.gray:active {
+    background: #ddd;
+}
+
+.orange {
+    background: #ff9f0a;
+    color: white;
+}
+
+.orange:active {
+    background: #ffd080;
+}
+
+.zero {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 28px;
+}
+
+@media (min-width: 500px) {
+    .calculator {
+        min-height: 750px;
+        border-radius: 35px;
+        border: 1px solid #333;
+    }
+}
